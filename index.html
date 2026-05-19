@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - Web前端开发工程师</title>
+    <style>
+        /* ===== 引入江湖书法字体 ===== */
+        @font-face {
+            font-family: "JiangHuShuFa";
+            src: url("No.289-ShangShouJiangHuShuFaTi-2.ttf") format("truetype");
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        /* 全局重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 50px 0;
+        }
+        .resume-container {
+            width: 800px;
+            height: auto;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .resume-header {
+            height: 200px;
+            background: linear-gradient(135deg, #4158D0 0%, #C850C0 100%);
+            color: #fff;
+            padding: 40px;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+        }
+        /* 姓名使用书法字体 */
+        .header-info h1 {
+            font-family: "JiangHuShuFa", "微软雅黑", sans-serif;
+            font-size: 48px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            letter-spacing: 4px;
+        }
+        .header-info p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        /* 头像样式 */
+        .resume-photo {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            overflow: hidden;
+            box-shadow: 0 0 10px #ccc;
+        }
+        .resume-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .resume-body {
+            display: flex;
+        }
+        .resume-left {
+            width: 30%;
+            background-color: #f8f9fa;
+            padding: 30px;
+        }
+        .resume-right {
+            width: 70%;
+            padding: 30px;
+        }
+        .module-title {
+            font-size: 20px;
+            color: #4158D0;
+            border-left: 4px solid #4158D0;
+            padding-left: 10px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .info-list {
+            list-style: none;
+        }
+        .info-list li {
+            margin-bottom: 15px;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+        }
+        .info-list li span {
+            color: #666;
+            margin-left: 8px;
+        }
+        .skill-item {
+            margin-bottom: 15px;
+        }
+        .skill-name {
+            font-size: 16px;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .skill-bar {
+            width: 100%;
+            height: 8px;
+            background-color: #eee;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .skill-progress {
+            height: 100%;
+            background-color: #4158D0;
+        }
+        .project-item, .edu-item {
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #eee;
+        }
+        .project-item h3, .edu-item h3 {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .project-item p, .edu-item p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+        .project-duty {
+            margin-top: 10px;
+            padding-left: 20px;
+            list-style: disc;
+        }
+        .self-intro {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        @media (max-width: 800px) {
+            .resume-container {
+                width: 95%;
+            }
+            .resume-body {
+                flex-direction: column;
+            }
+            .resume-left, .resume-right {
+                width: 100%;
+            }
+            .resume-header{
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap:15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="resume-header">
+            <div class="header-info">
+                <h1></h1>
+                <p>Web前端开发工程师 | 求职意向：前端开发实习生</p>
+            </div>
+            <div class="resume-photo">
+                <img src="019ba12a4bf6a97144e4c29ca4e9a743.jpg" alt="个人照片">
+            </div>
+        </div>
+
+        <div class="resume-body">
+            <div class="resume-left">
+                <div class="info-module">
+                    <h2 class="module-title">个人信息</h2>
+                    <ul class="info-list">
+                        <li>性别：<span>男</span></li>
+                        <li>年龄：<span>19岁</span></li>
+                        <li>联系电话：<span>1888888888</span></li>
+                        <li>QQ邮箱：<span>0001@qq.com</span></li>
+                        <li>学历：<span>大专</span></li>
+                        <li>所在城市：<span>湛江市</span></li>
+                    </ul>
+                </div>
+
+                <div class="skill-module" style="margin-top: 40px;">
+                    <h2 class="module-title">专业技能</h2>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML5</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>CSS3</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>网页布局</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-right">
+                <div class="edu-module">
+                    <h2 class="module-title">教育经历</h2>
+                    <div class="edu-item">
+                        <h3>顺德职业技术大学 | 软件技术专业</h3>
+                        <p>2025.09 - 2026.06</p>
+                        <p>主修课程：网页制作、前端开发、计算机基础、JavaScript程序设计</p>
+                    </div>
+                </div>
+
+                <div class="project-module" style="margin-top: 40px;">
+                    <h2 class="module-title">项目经验</h2>
+                    <div class="project-item">
+                        <h3>个人Web简历页面制作</h3>
+                        <p>项目时间：2026.04  技术：HTML+CSS</p>
+                        <ul class="project-duty">
+                            <li>使用HTML搭建简历整体结构，运用div、列表、标题等标签完成布局</li>
+                            <li>利用CSS盒模型、浮动完成页面排版</li>
+                            <li>添加渐变背景、圆角、阴影、文字样式美化页面</li>
+                            <li>完成页面基础排版，保证页面整洁美观</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="self-module" style="margin-top: 40px;">
+                    <h2 class="module-title">自我评价</h2>
+                    <p class="self-intro">
+                    在校系统学习前端开发相关知识，熟练掌握HTML与CSS基础语法，能够独立完成静态网页布局与样式美化，熟悉网页基础布局、页面美化等前端常用知识点。具备扎实的代码编写能力，学习态度端正，接受新知识速度快，做事认真细心，有良好的团队协作意识。热爱前端行业，愿意从基层岗位做起，不断积累项目经验，提升自身技术水平，认真完成工作中的各项任务。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
